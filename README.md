@@ -9,7 +9,9 @@
 異世界側の舞台は、ユーザー提供の地図 **The Isle of Caerwyn** を正本とします。
 
 - 面積 500 km²、人口 約18,000人、3つの男爵領（Three Baronies）
-- 地図画像: `assets/caerwyn-map.png`（※画像はバイナリのため、このリポジトリへは別途アップロードする。ファイルが無い間は `skill/world.md` の拠点・隣接表を正本とする）
+- 地図画像: `assets/caerwyn-map.png`
+
+![Caerwyn島の地図](assets/caerwyn-map.png)
 - 世界設定の正本: `skill/world.md` — 地図と本文が食い違う場合は本文の隣接表を優先する
 
 ## 形式（tarkov形式からの変更点を含む）
